@@ -1,0 +1,36 @@
+messages:
+  prefix: "&b[DiaCore] &f"
+  no-permission: "{prefix}&c권한이 없습니다."
+  reload: "{prefix}&a리로드 완료!"
+  player-only: "{prefix}&c플레이어만 사용할 수 있습니다."
+  nickname-usage: "{prefix}&c사용법: /닉네임 <닉네임>"
+  nickname-too-long: "{prefix}&c닉네임은 8글자 이하만 가능합니다."
+  nickname-set: "{prefix}&a닉네임이 &e{nickname}&a(으)로 변경되었습니다."
+
+worlds:
+  mine: "광산채널"
+  world: "야생채널"
+  world_nether: "네더채널"
+  world_the_end: "엔드채널"
+
+# mode: CLASSIC(기본)  /  DIAMOND(다이아서버)
+nametag:
+  mode: DIAMOND
+  diamond-refresh-delay-ticks: 100  # 다이아 변경 시 5초마다 갱신
+  diamond-icon: ""
+
+scoreboard:
+  enabled: true
+  update-ticks: 20
+  title: "&#ff4dc4갑&#ff4d88자&#c44dff기"
+  lines:
+    - "&8&m────────────"
+    - "&f닉네임 &e%nickname%"
+    - "&f위치 &a%world%"
+    - ""
+    - "&f제출 &b%submitted%개"
+    - "&f남은 다이아 &c%remaining%개"
+    - "&f현재 순위 &6%rank%위"
+    - ""
+    - "&f온라인 &a%online%명"
+    - "&8&m────────────"

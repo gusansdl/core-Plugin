@@ -1,0 +1,56 @@
+name: DiaCore
+main: org.mundo.core.Main
+version: 1.0
+api-version: '1.21'
+
+depend:
+  - DiamondContent
+
+softdepend:
+  - PlaceholderAPI
+  - TAB
+
+channels:
+  outgoing:
+    - diaclient:nametag
+
+commands:
+  리로드코어:
+    description: DiaCore 관리 명령어
+    usage: /리로드코어 리로드
+    permission: diacore.admin
+
+  닉네임:
+    description: 닉네임 설정
+    usage: /닉네임 <닉네임>
+
+  칭호:
+    description: 보유 중인 칭호 목록을 엽니다.
+    usage: /칭호
+
+  칭호발급:
+    description: 플레이어에게 칭호를 지급합니다.
+    usage: /칭호발급 <플레이어> <칭호>
+    permission: diacore.admin
+
+  네임태그갱신:
+    description: 플레이어 네임태그 갱신
+    permission: op
+
+  칭호관리:
+    description: OP 전용 플레이어 칭호 관리
+    usage: /칭호관리 <닉네임>
+    permission: op
+
+  칭호전체초기화:
+    description: OP 전용 전체 칭호 초기화
+    usage: /칭호전체초기화
+    permission: op
+
+  쓰레기통:
+    description: 쓰레기통을 엽니다.
+    usage: /쓰레기통
+
+permissions:
+  diacore.admin:
+    default: op
